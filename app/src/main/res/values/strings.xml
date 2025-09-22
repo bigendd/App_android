@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My Application</string>
+        <!-- autres strings... -->
+
+        <string-array name="types_frais">
+            <item>Transport</item>
+            <item>Hébergement</item>
+            <item>Repas</item>
+            <item>Matériel</item>
+            <item>Formation</item>
+        </string-array>
+</resources>
